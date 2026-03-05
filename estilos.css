@@ -1,0 +1,61 @@
+/* Configurações Gerais */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4; /* Fundo cinza bem clarinho para destacar o card */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* O Card do Formulário */
+.container {
+    background-color: #ffffff; /* Branco puro */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    color: #d32f2f; /* Vermelho simpático */
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Estilo dos Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; /* Garante que o padding não aumente o tamanho */
+    font-size: 16px;
+}
+
+input:focus {
+    border-color: #d32f2f; /* Destaque vermelho ao clicar */
+    outline: none;
+}
+
+/* O Botão de Salvar */
+button {
+    width: 100%;
+    background-color: #d32f2f; /* Vermelho principal */
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #b71c1c; /* Vermelho um pouco mais escuro no hover */
+}

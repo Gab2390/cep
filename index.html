@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro com Busca de CEP</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Cadastro de Usuário</h1>
+        <form id="cadastro-form">
+            <div class="campo">
+                <label for="cep">CEP:</label>
+                <input type="text" id="cep" maxlength="9" placeholder="00000-000" required>
+            </div>
+
+            <div class="campo">
+                <label for="logradouro">Rua:</label>
+                <input type="text" id="logradouro" required>
+            </div>
+
+            <div class="campo">
+                <label for="bairro">Bairro:</label>
+                <input type="text" id="bairro" required>
+            </div>
+
+            <div class="campo">
+                <label for="cidade">Cidade:</label>
+                <input type="text" id="cidade" required>
+            </div>
+
+            <div class="campo">
+                <label for="uf">Estado (UF):</label>
+                <input type="text" id="uf" maxlength="2" required>
+            </div>
+
+            <button type="submit" id="btn-salvar">Salvar Dados 💾</button>
+        </form>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
